@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+    
+}
+
+.container-register{
+    width: 40%;
+    margin: 40px auto;
+    padding:40px 0px;
+    
+    
+}
+
+/* Khung form */
+.form-account{
+    width: 100%;
+    background: rgb(157, 220, 241);
+    padding: 25px 30px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Tiêu đề */
+.tille{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #333;
+}
+
+.form-account form div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-account label{
+    width: 30%;
+    font-size: 15px;
+    color: #333;
+}
+
+.form-account input[type="text"],
+.form-account input[type="password"]{
+    width: 70%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Nút đăng ký */
+.submit{
+    justify-content: center !important;
+}
+
+.submit input{
+    width: 120px;
+    background: #ff6600;
+    color: white;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.submit input:hover{
+    background: #e65c00;
+}
+.mess{
+	color:red;
+}

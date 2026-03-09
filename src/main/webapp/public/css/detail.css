@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+    
+}
+.container-detail{
+    width: 70%;
+    margin: 0 auto;
+}
+
+.detail-product{
+    margin-top: 30px;
+    display: flex;
+    background-color:  rgb(157, 220, 241);
+    border-radius:8px ;
+}
+
+.left-detail-product{
+    width: 50%;
+    margin: 40px 40px;
+}
+
+.right-detail-product{
+    padding: 20px;
+}
+
+.top-left-detail-product{
+    display: flex;
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center;    
+}
+
+.top-image-detail{ 
+    padding: 30px 30px;
+    max-width: 400px;
+    border: 2px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(252, 218, 155);
+}
+
+.bottom-left-detail-product{
+    display: flex;
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center;    
+}
+
+.bottom-image-detail{
+    margin: 10px;
+    padding: 8px;
+    max-width: 100px;
+    border: 1px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(234, 221, 197);
+
+}
+
+.bottom-image-detail:hover{
+    border: 3px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: orange;
+    transition: all 0.1s ease;
+}
+
+/*-----right-------*/
+.name-brand{
+    color: orange;
+    text-decoration: none;
+    margin: 10px;
+    margin-left:0px ;
+    display: flex;
+}
+
+.name-brand p{
+    color: orange;
+}
+
+.card-subtitle ul{
+    list-style: none;
+    padding-left: 0px;
+    display: flex;
+    margin-bottom: 0px;
+}
+.card-subtitle ul li i{
+    color:gold;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.number-star{
+    font-size: 20px;
+    padding-right: 12px;
+}
+
+.card-subtitle ul{
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.card-subtitle ul li{
+    font-size: 30px;
+}
+
+.price{
+    background-color: rgb(247, 239, 228);
+    padding: 10px 10px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
+.text-detail{
+    margin: 10px 0px;
+    font-size: 19px;
+}
+
+.text-detail p{
+    font-size: 17px;
+}
+
+.button-buy{
+    background-color: orange;
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: none;
+
+}
+

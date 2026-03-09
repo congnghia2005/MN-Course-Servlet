@@ -1,0 +1,129 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NỀN CHUNG */
+body {
+    background-color: #f4f9fc;
+    color: #333;
+    padding: 30px;
+}
+
+/* TIÊU ĐỀ */
+h2 {
+    text-align: center;
+    color: #1e88e5; /* xanh da trời */
+    margin-bottom: 25px;
+}
+
+/* FORM CRUD */
+form {
+    background: #ffffff;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* NÚT */
+form button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+/* BẢNG DANH SÁCH NÂNG CẤP */
+table {
+    width: 70%;
+    margin:0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+table th {
+    background-color: #1e88e5; /* màu xanh */
+    color: #fff;
+    font-weight: 600;
+}
+
+table tr:nth-child(even) {
+    background-color: #f4f9fc; /* xen kẽ */
+}
+
+table tr:hover {
+    background-color: #e3f2fd; /* hover dòng */
+}
+
+table a {
+    text-decoration: none;
+    color: #1e88e5;
+    font-weight: 500;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* NÚT SỬA / XÓA TRONG BẢNG */
+table a.button {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+table a.button.edit {
+    background-color: #4caf50; /* màu xanh lá cho Sửa */
+}
+
+table a.button.edit:hover {
+    background-color: #43a047;
+}
+
+table a.button.delete {
+    background-color: #f44336; /* màu đỏ cho Xóa */
+}
+
+table a.button.delete:hover {
+    background-color: #e53935;
+}

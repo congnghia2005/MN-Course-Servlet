@@ -1,0 +1,39 @@
+.header{
+    background-color: white;
+    border-bottom:1px solid red ;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+
+.container-header{
+    width: 70%; 
+    height: 65px;
+    margin: auto;
+
+}
+
+.menu{
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.menu-item{
+    text-decoration: none;
+    color: black;
+}
+
+.login{
+    color: white;
+    background-color: red;
+    border: 1px solid red;
+    border-radius: 2px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}

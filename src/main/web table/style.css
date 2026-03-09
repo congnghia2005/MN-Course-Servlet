@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+.table-1{
+    margin: auto;
+    padding: 20px 0px;
+}
+tr, td, th{
+    border: 1px solid black;
+    text-align: left;
+    padding: 5px;
+}
+
+.name{
+    width: 500px;
+    height: auto;
+}
+
+.MSSV{
+    width: 500px;
+    height: auto;
+}
+
+.table-2{
+    margin: auto;
+    padding: 20px 0px;
+}
+
+
+
+.table-2 tr th{
+    border: 1px dotted red;
+    text-align: left;
+    padding: 5px;
+}
+
+.table-2 tr td{
+    border: 1px dotted red;
+    text-align: left;
+    padding: 5px;
+}
